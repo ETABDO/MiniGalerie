@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma Galerie Interactive</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Ma Galerie Interactive</h1>
+
+    <div class="gallery">
+        <img src="images/wallpaperflare.com_wallpaper (3).jpg" alt="Photo 1" onclick="openModal(this)">
+        <img src="images/wallpaperflare.com_wallpaper (2).jpg" alt="Photo 2" onclick="openModal(this)">
+        <img src="images/wallpaperflare.com_wallpaper (4).jpg" alt="Photo 3" onclick="openModal(this)">
+        <img src="images/wallpaperflare.com_wallpaper.jpg" alt="Photo 4" onclick="openModal(this)">
+    </div>
+
+    <!-- Modal pour afficher l'image en grand -->
+    <div id="modal" class="modal" onclick="closeModal()">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modal-img">
+        <div id="caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
